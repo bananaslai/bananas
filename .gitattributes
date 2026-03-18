@@ -1,3 +1,7 @@
+Scorecard[[:space:]]Heatmap/*.ipynb filter=lfs diff=lfs merge=lfs -text
+Scorecard[[:space:]]Heatmap/*.html filter=lfs diff=lfs merge=lfs -text
+Scorecard[[:space:]]Heatmap/**/*.shp filter=lfs diff=lfs merge=lfs -text
+Scorecard[[:space:]]Heatmap/**/*.shx filter=lfs diff=lfs merge=lfs -text
 *.ipynb filter=lfs diff=lfs merge=lfs -text
 *.html filter=lfs diff=lfs merge=lfs -text
 *.shp filter=lfs diff=lfs merge=lfs -text
